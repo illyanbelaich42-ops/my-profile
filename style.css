@@ -1,0 +1,115 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Montserrat:wght@600&display=swap");
+
+body {
+  background-color: #f2f4f7;
+  font-family: "Open Sans", sans-serif;
+  color: #333333;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  color: #1b2a4a;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+h2 {
+  font-size: 20px;
+}
+
+h3 {
+  font-size: 16px;
+}
+
+a {
+  color: #1d6fb8;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #f28c28;
+}
+
+/* container centré */
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+.card-white {
+  background: white;
+  border-radius: 4px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  margin-bottom: 20px;
+  border-top: 4px solid #f28c28;
+}
+
+/* une couleur par passion */
+#boxe {
+  border-top: 4px solid #e4572e;
+}
+
+#aviation {
+  border-top: 4px solid #1d6fb8;
+}
+
+#data {
+  border-top: 4px solid #1b2a4a;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.img-circle {
+  width: 150px;
+  border-radius: 50%;
+}
+
+.btn-orange {
+  background-color: #f28c28;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 4px;
+}
+
+.btn-orange:hover {
+  color: white;
+  opacity: 0.8;
+}
+
+.list-inline {
+  list-style: none;
+  padding: 0;
+}
+
+.list-inline > li {
+  display: inline;
+  margin: 0 10px;
+}
+
+/* responsive */
+@media (max-width: 960px) {
+  .container {
+    width: 600px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: 450px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}
